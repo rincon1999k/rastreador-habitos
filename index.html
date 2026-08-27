@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hábitos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Meus Hábitos</h1>
+      <p class="subtitle" id="today-label"></p>
+    </header>
+
+    <form id="add-form" class="add-form">
+      <input type="text" id="habit-input" placeholder="Novo hábito, ex: Beber água" autocomplete="off" maxlength="40">
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p>Nenhum hábito ainda.</p>
+      <p class="empty-sub">Adicione o primeiro acima e comece hoje.</p>
+    </div>
+
+    <ul id="habit-list" class="habit-list"></ul>
+  </div>
+
+  <template id="habit-template">
+    <li class="habit-card">
+      <div class="habit-main">
+        <button class="check-btn" aria-label="Marcar hoje"></button>
+        <div class="habit-info">
+          <span class="habit-name"></span>
+          <span class="habit-streak"></span>
+        </div>
+        <button class="delete-btn" aria-label="Excluir hábito" title="Excluir">✕</button>
+      </div>
+      <div class="week-dots"></div>
+    </li>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
